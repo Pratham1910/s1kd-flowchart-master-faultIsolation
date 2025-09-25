@@ -1,0 +1,18 @@
+digraph "Car - General fault isolation procedure" {
+graph [splines=ortho]
+{id796932 [label="Car will not start" shape=rectangle color=green style="solid" fontcolor=black tooltip="Preliminary requirement"]} -> id797031 [ style="solid" tooltip="Preliminary requirement" labeltooltip="Preliminary requirement"]
+{id797031 [label="Do warning lights appear?" shape=diamond color=blue style="solid" fontcolor=black tooltip="Step 1"]} -> id797063 [xlabel=" Yes " style="solid" tooltip="Step 1.1" labeltooltip="Step 1.1"]
+{id797031 [ style="solid" fontcolor=black tooltip="Step 1"]} -> id797083 [xlabel=" No " style="solid" tooltip="Step 1.2" labeltooltip="Step 1.2"]
+{id797063 [label="Battery is flat, call 
+mechanic" shape=rectangle color=red style="solid" fontcolor=black tooltip="Step 2"]} [ style="solid" tooltip="Step 2" labeltooltip="Step 2"]
+{id797083 [label="Lock & unlock car to disable 
+immobiliser and try starting 
+again" shape=rectangle color=red style="solid" fontcolor=black tooltip="Step 3"]} -> id797085 [ style="solid" tooltip="Step 3" labeltooltip="Step 3"]
+{id797085 [label="Does the engine still not 
+start?" shape=diamond color=blue style="solid" fontcolor=black tooltip="Step 4"]} -> id795236 [xlabel=" Yes " style="solid" tooltip="Step 4.1" labeltooltip="Step 4.1"]
+{id797085 [ style="solid" fontcolor=black tooltip="Step 4"]} -> id795222 [xlabel=" No " style="solid" tooltip="Step 4.2" labeltooltip="Step 4.2"]
+{id795236 [label="Engine is flooded/other 
+technical issue, call 
+mechanic" shape=rectangle color=red style="solid" fontcolor=black tooltip="Step 5"]} [ style="solid" tooltip="Step 5" labeltooltip="Step 5"]
+{id795222 [label="Car is working" shape=rectangle color=red style="solid" fontcolor=black tooltip="Step 6"]} [ style="solid" tooltip="Step 6" labeltooltip="Step 6"]
+}
